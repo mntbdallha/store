@@ -10,7 +10,7 @@
     <title>قالب لوحة القيادة · Bootstrap v5.3</title>
     <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/dashboard-rtl/" />
     <script src="{{ asset('assets/js/color-modes.js') }}"></script>
-    <link href="{{ asset('assets/dist/css/bootstrap.rtl.min.css') }}" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.rtl.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
     <link href="{{ asset('dashboard.rtl.css') }}" rel="stylesheet" />
     <style>
@@ -346,6 +346,11 @@
                                     المنتجات
                                 </a>
                             </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ route('admin.service_requests.index') }}">
+                                    طلبات الخدمات
+                                </a>
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -355,7 +360,8 @@
             </main>
         </div>
     </div>
-    <script src="../assets/dist/js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous">
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.3.2/dist/chart.umd.js"
         integrity="sha384-eI7PSr3L1XLISH8JdDII5YN/njoSsxfbrkCTnJrzXt+ENP5MOVBxD+l6sEG4zoLp" crossorigin="anonymous"
         class="astro-vvvwv3sm"></script>
